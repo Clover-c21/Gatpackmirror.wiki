@@ -1,0 +1,1 @@
+Welcome to the Gatopack wiki, a place for me and my collaborators to leave notes on how MC resourcepacks and datapack actually work compared to what certain sources say. These solutions work on **_our_** server, and may not work on yours, this is just so we can keep our sanity.
